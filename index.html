@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YT Downloader Premium</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1>Downloader</h1>
+        <p class="subtitle">Unduh video & audio kualitas terbaik</p>
+        
+        <input type="url" id="yt-url" placeholder="Paste link YouTube di sini..." required autocomplete="off">
+        <button id="check-btn" class="btn btn-check">
+            <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+            Analisis Link
+        </button>
+        
+        <div id="status-message"></div>
+
+        <div id="options-area">
+            <label>Pilih Format Unduhan:</label>
+            <select id="format-select">
+                <optgroup label="Video (Gambar + Suara)">
+                    <option value="mp4">MP4 (Paling Kompatibel)</option>
+                    <option value="webm">WEBM</option>
+                    <option value="mkv">MKV</option>
+                </optgroup>
+                <optgroup label="Audio Saja (Hanya Suara)">
+                    <option value="m4a">M4A (Bawaan YT - Cepat)</option>
+                    <option value="mp3">MP3</option>
+                    <option value="wav">WAV</option>
+                </optgroup>
+            </select>
+
+            <div id="audio-size-info">Estimasi Ukuran: - MB</div>
+
+            <div id="resolution-container">
+                <label>Pilih Kualitas Video:</label>
+                <select id="res-select"></select>
+            </div>
+            
+            <button id="download-btn" class="btn btn-download">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+                Mulai Unduh
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+body { 
+    font-family: 'Plus Jakarta Sans', sans-serif; 
+    background: linear-gradient(135deg, #e0e7ff 0%, #fae8ff 100%); 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    min-height: 100vh; 
+    margin: 0; 
+    color: #1f2937; 
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.card { 
+    background: rgba(255, 255, 255, 0.9); 
+    padding: 40px; 
+    border-radius: 24px; 
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08), inset 0 1px 0 rgba(255, 255, 255, 1); 
+    width: 100%; 
+    max-width: 420px; 
+    text-align: center;
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    transition: transform 0.3s ease;
+}
+
+.card:hover { transform: translateY(-5px); }
+
+h1 { 
+    font-size: 26px; 
+    font-weight: 700; 
+    margin-bottom: 8px; 
+    background: linear-gradient(135deg, #4f46e5, #d946ef);
+    -webkit-background-clip: text;
+    background-clip: text; 
+    -webkit-text-fill-color: transparent;
+    color: transparent; 
+}
+
+p.subtitle { font-size: 14px; color: #6b7280; margin-bottom: 28px; margin-top: 0; }
+
+input[type="url"], select { 
+    width: 100%; padding: 16px; margin-bottom: 16px; border: 2px solid #e5e7eb; 
+    border-radius: 12px; box-sizing: border-box; font-size: 15px; font-family: inherit;
+    outline: none; transition: all 0.2s; background: #f9fafb;
+}
+
+input[type="url"]:focus, select:focus { 
+    border-color: #6366f1; background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+}
+
+.btn { 
+    color: #ffffff; border: none; padding: 16px; border-radius: 12px; font-size: 16px; 
+    font-weight: 600; font-family: inherit; width: 100%; cursor: pointer; 
+    transition: all 0.2s; margin-bottom: 12px; display: flex; justify-content: center;
+    align-items: center; gap: 8px;
+}
+
+.btn-check { background: linear-gradient(135deg, #6366f1, #a855f7); box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3); }
+.btn-check:hover { background: linear-gradient(135deg, #4f46e5, #9333ea); box-shadow: 0 6px 16px rgba(99, 102, 241, 0.4); }
+
+.btn-download { background-color: #111827; box-shadow: 0 4px 12px rgba(17, 24, 39, 0.2); }
+.btn-download:hover { background-color: #000000; box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3); }
+
+.btn:active { transform: scale(0.97); }
+.btn:disabled { background: #d1d5db; box-shadow: none; cursor: not-allowed; transform: none; color: #9ca3af; }
+
+#options-area { 
+    display: none; margin-top: 24px; text-align: left; border-top: 1px solid #e5e7eb; 
+    padding-top: 24px; animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+label { font-size: 13px; font-weight: 700; color: #374151; margin-bottom: 8px; display: block; text-transform: uppercase; letter-spacing: 0.5px;}
+
+#audio-size-info {
+    display: none; font-size: 14px; font-weight: 600; color: #10b981; margin-top: -8px; 
+    margin-bottom: 16px; background: #d1fae5; padding: 8px 12px; border-radius: 8px; 
+    text-align: center; border: 1px solid #a7f3d0;
+}
+
+#status-message { margin-top: 16px; font-size: 14px; font-weight: 500;}
+.success { color: #10b981; } .error { color: #ef4444; }
+
+@media (max-width: 480px) {
+    .card { padding: 30px 20px; border-radius: 20px; }
+    h1 { font-size: 22px; }
+    input[type="url"], select, .btn { padding: 14px; font-size: 15px; }
+}
