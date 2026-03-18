@@ -3,48 +3,63 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>YT Downloader Premium</title>
+    <title>SaveYT - Gampang Downloadnya</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2250%22 fill=%22%236366f1%22/><path d=%22M50 70 L30 45 L45 45 L45 25 L55 25 L55 45 L70 45 Z%22 fill=%22white%22/></svg>">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+    <div class="ps-bg">
+        <div class="shape cross"></div>
+        <div class="shape circle"></div>
+        <div class="shape triangle"></div>
+        <div class="shape square"></div>
+        <div class="shape cross delay-1"></div>
+        <div class="shape circle delay-2"></div>
+    </div>
+
     <div class="card">
-        <h1>Downloader</h1>
-        <p class="subtitle">Unduh video & audio kualitas terbaik</p>
+        <h1>SaveYT</h1>
+        <p class="subtitle">Bungkus video & musik dari YouTube tanpa ribet.</p>
         
-        <input type="url" id="yt-url" placeholder="Paste link YouTube di sini..." required autocomplete="off">
+        <div class="input-wrapper">
+            <input type="url" id="yt-url" placeholder="Taruh link YouTube di sini..." required autocomplete="off">
+            <button id="paste-btn" class="paste-btn" title="Paste langsung dari salinan">
+                <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+            </button>
+        </div>
+
         <button id="check-btn" class="btn btn-check">
             <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
-            Analisis Link
+            Cek Link
         </button>
         
         <div id="status-message"></div>
 
         <div id="options-area">
-            <label>Pilih Format Unduhan:</label>
+            <label>Mau format apa nih?</label>
             <select id="format-select">
-                <optgroup label="Video (Gambar + Suara)">
-                    <option value="mp4">MP4 (Paling Kompatibel)</option>
+                <optgroup label="Video (Ada gambarnya)">
+                    <option value="mp4">MP4 (Paling aman & umum)</option>
                     <option value="webm">WEBM</option>
                     <option value="mkv">MKV</option>
                 </optgroup>
-                <optgroup label="Audio Saja (Hanya Suara)">
-                    <option value="m4a">M4A (Bawaan YT - Cepat)</option>
-                    <option value="mp3">MP3</option>
-                    <option value="wav">WAV</option>
+                <optgroup label="Audio (Suara doang)">
+                    <option value="m4a">M4A (Bawaan asli - Cepet)</option>
+                    <option value="mp3">MP3 (Bisa diputar di mana aja)</option>
                 </optgroup>
             </select>
 
-            <div id="audio-size-info">Estimasi Ukuran: - MB</div>
+            <div id="audio-size-info">Bakal ngabisin kuota: - MB</div>
 
             <div id="resolution-container">
-                <label>Pilih Kualitas Video:</label>
+                <label>Pilih resolusi:</label>
                 <select id="res-select"></select>
             </div>
             
             <button id="download-btn" class="btn btn-download">
                 <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
-                Mulai Unduh
+                Gas Download!
             </button>
         </div>
     </div>
